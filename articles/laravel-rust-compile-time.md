@@ -3,7 +3,7 @@ title: "Laravel Rustの開発生産性を検証していたら、本家のコン
 emoji: "🦀"
 type: "tech"
 topics: ["laravel", "rust", "php", "oss"]
-published: false
+published: true
 ---
 
 ## はじめに
