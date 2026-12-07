@@ -10,6 +10,8 @@ published: true
 
 2026年12月1日（米国時間）、Laravel の Rust 版である Laravel Rust のベータ版が公開されました。翌日には Laravel Go も公開されています。
 
+[Introducing Laravel for Rust](https://laravel.com/blog/introducing-laravel-for-rust)
+
 公式のベンチマークでは、Laravel Rust のピークスループットは 1,774 RPS、Laravel PHP は 97 RPS でした。約18倍です。発表直後の話題も、ほとんどがこの実行性能に関するものでした。
 
 一方で、私が気になったのは開発しているあいだの速さです。Rust は実行が速い代わりに、コンパイルを待つ時間があります。コードを1行直してから結果が見えるまで、テストが返ってくるまで、CI が終わるまで。PHP ならほぼゼロだったこの時間が、Laravel Rust ではどのくらいになるのか。
